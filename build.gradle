@@ -1,8 +1,17 @@
 plugins {
     id "java"
+    id "idea"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+// MCreator's build script configures idea.project, which only exists on the root project. As MCreator is included
+// here as a subproject, share this root project's IDEA project model with it so its configuration does not fail
+if(mcreator_path != "unassigned") {
+    project(':MCreator').plugins.withType(IdeaPlugin).configureEach { ideaPlugin ->
+        ideaPlugin.model.project = rootProject.idea.project
+    }
+}
 
 tasks.named('processResources') {
     filesMatching('plugin.json') {
@@ -41,7 +50,7 @@ subprojects { subproject ->
                 dependsOn rootProject.jar
 
                 environment("MCREATOR_PLUGINS_FOLDER", new File(rootProject.projectDir, "/build/libs"))
-                environment("MCREATOR_TEST_GENERATORS", "neoforge-1.21.1, neoforge-26.1.2")
+                environment("MCREATOR_TEST_GENERATORS", "neoforge-1.21.1, neoforge-26.3")
 
                 workingDir = mcreator_path
             }
