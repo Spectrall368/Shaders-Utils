@@ -1,7 +1,7 @@
 # Shaders Utils plugin is available for
   Forge: 1.14.4, 1.15.2, 1.16.5, 1.17.1, 1.18.2, 1.19.2, 1.19.4, 1.20.1  
 
-  NeoForge: 1.20.1, 1.20.4, 1.20.6, 1.21.1, 1.21.4, 1.21.8, 26.1.2
+  NeoForge: 1.20.1, 1.20.4, 1.20.6, 1.21.1, 1.21.4, 1.21.8, 26.1.2, 26.3
 
   Fabric: Not possible atm
 
@@ -50,6 +50,8 @@ Minecraft Shaders List: [here](https://minecraft.wiki/w/Super_Secret_Settings)
 - [NeoForge 1.20.6 Generator](https://mcreator.net/plugin/118523/minecraft-neoforge-1206-java-editiondatapack-generator)
 
 - [NeoForge 1.21.4 Generator](https://mcreator.net/plugin/120231/neoforge-1214-generator)
+
+- [NeoForge 1.21.8 Generator](https://mcreator.net/plugin/125228/neoforge-1218-generator)
 
 ## Contributing
 
