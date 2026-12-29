@@ -1,8 +1,8 @@
 {
   "shaders-utils": {
-    "latest": "1.7.2",
+    "latest": "1.7.3",
     "changes": [
-      "Added Neo 26.1.2 support"
+      "Added Neo 26.3 support"
     ]
   }
 }
